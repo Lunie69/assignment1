@@ -4,7 +4,7 @@
 
 This project contains four exercises created using the Go programming language.
 
-The project demonstrates basic Go concepts such as structs, methods, interfaces, maps, slices, loops and functions.
+The project demonstrates initial concepts of Go: structs, methods, interfaces, maps, slices, loops and functions.
 
 ## Project Structure
 
